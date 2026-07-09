@@ -1,0 +1,12 @@
+# Build artifacts
+physics_sim
+*.o
+*.obj
+*.out
+build/
+
+# Runtime-generated scene saves
+scene.save
+
+# macOS
+.DS_Store
